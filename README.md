@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Akshi 👋
 
-<!--
-**akshi-vyas/akshi-vyas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master of Computer Science (Cyber Security) student at the University of Wollongong,
+with experience as a software developer.
 
-Here are some ideas to get you started:
+## 🔭 Currently working on
+- A Python log analyser to detect suspicious logins
+- A home security lab
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Python
+- SQL
+- HTML
+- CSS
+- Javascript
+- jQuery
+
+
+## 📜 Certification
+- Google Cybersecurity Professional Certificate (2026)
+
+## 📫 Contact
+- Email: akshivyas2002@gmail.com
+- LinkedIn: https://www.linkedin.com/in/akshi-vyas-817806423/
